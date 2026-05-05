@@ -199,7 +199,10 @@
   }
 
   .searchWrapper {
-    max-width: 100%;
+    max-width: 60%;
+  }
+  .inputButton {
+    right: -145px;
   }
 }
 
@@ -219,7 +222,12 @@
     padding-right: 105px;
     font-size: 14px;
   }
-
+  .searchWrapper {
+    max-width: 40%;
+  }
+  .inputButton {
+    right: -145px;
+  }
   .inputButton {
     height: 44px;
     padding: 0 18px;
