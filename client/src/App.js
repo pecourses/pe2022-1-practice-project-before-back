@@ -18,6 +18,7 @@ import ContestCreationPage from './pages/ContestCreation/ContestCreationPage';
 import CONSTANTS from './constants';
 import browserHistory from './browserHistory';
 import ChatContainer from './components/Chat/ChatComponents/ChatContainer/ChatContainer';
+import RecommendedForYou from './pages/RecommendedForYou/RecommendedForYou';
 
 class App extends Component {
   render () {
@@ -77,6 +78,7 @@ class App extends Component {
             })}
           />
           <Route exact path='/dashboard' component={PrivateHoc(Dashboard)} />
+          <Route exact path='/recommended-for-you' component={RecommendedForYou} />
           <Route
             exact
             path='/contest/:id'

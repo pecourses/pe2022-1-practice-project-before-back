@@ -28,3 +28,23 @@ export const questions = [
     "answer": "Check out our FAQs or send us a message. For assistance with launching a contest, you can also call us at (877) 355-3585 or schedule a Branding Consultation."
   }
 ];
+export const recommendedDomains = [
+  {
+    id: 1,
+    name: 'Ticket.com',
+    image: 'https://img.atom.com/story_images/visual_images/9416574.jpg?class=listing',
+    action: 'Make Offer',
+  },
+  {
+    id: 2,
+    name: 'Healthora.com',
+    image: 'https://img.atom.com/story_images/visual_images/12385444.jpg?class=listing',
+    action: 'Make Offer',
+  },
+  {
+    id: 3,
+    name: 'TechNest.com',
+    image: 'https://img.atom.com/story_images/visual_images/1703499821-Ticket.png?class=listing',
+    action: 'Make Offer',
+  }
+];

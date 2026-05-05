@@ -69,6 +69,14 @@ class Header extends React.Component {
                 </Link>
               </li>
               <li>
+                <Link
+                  to='/recommended-for-you'
+                  style={{ textDecoration: 'none' }}
+                >
+                  <span>Recommended for you</span>
+                </Link>
+              </li>
+              <li>
                 <span onClick={this.logOut}>Logout</span>
               </li>
             </ul>

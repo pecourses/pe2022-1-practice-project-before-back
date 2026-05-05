@@ -6,7 +6,7 @@ import RegistrationForm from '../../components/RegistrationForm/RegistrationForm
 import styles from './RegistrationPage.module.sass';
 import { clearAuthError } from '../../store/slices/authSlice';
 import CONSTANTS from '../../constants';
-import {questions} from '../../utils/helpers';
+import {questions} from '../../utils/data';
 
 const RegistrationPage = props => {
   props.clearError();
