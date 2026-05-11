@@ -69,13 +69,14 @@
   background: transparent;
 }
 
-.featureText h3 {
+.featureTextTitle {
   font-size: 18px;
   color: #191b3f;
   font-weight: 700;
   margin: 0 0 10px 0;
 }
-.featureText p {
+
+.featureTextContent {
   font-size: 16px;
   color: #6b7280;
   line-height: 1.5;

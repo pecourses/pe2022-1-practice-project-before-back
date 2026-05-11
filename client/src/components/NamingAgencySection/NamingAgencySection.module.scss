@@ -64,19 +64,17 @@
     background: transparent;
   }
 }
-.featureText {
 
-  h3 {
-    font-size: 18px;
-    color: #191b3f;
-    font-weight: 700;
-    margin: 0 0 10px 0;
-  }
-  p {
-    font-size: 16px;
-    color: #6b7280;
-    line-height: 1.5;
-  }
+.featureTextTitle {
+  font-size: 18px;
+  color: #191b3f;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+.featureTextContent {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.5;
 }
 
 .button {

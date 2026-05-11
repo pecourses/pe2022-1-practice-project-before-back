@@ -46,8 +46,8 @@ const NamingAgencySection = () => {
               <img src={feature.icon} alt={feature.title} />
             </div>
            <div className={styles.featureText}>
-             <h3>{feature.title}</h3>
-             <p>{feature.text}</p>
+             <h3 className={styles.featureTextTitle}>{feature.title}</h3>
+             <p className={styles.featureTextContent}>{feature.text}</p>
            </div>
           </div>
         ))}
