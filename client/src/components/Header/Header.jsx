@@ -36,7 +36,7 @@ class Header extends React.Component {
               }
               alt='user'
             />
-            <span>{`Hi, ${this.props.data.displayName}`}</span>
+            <span>{`Hi, ${this.props.data.firstName} ${this.props.data.lastName}`}</span>
             <img
               src={`${CONSTANTS.STATIC_IMAGES_PATH}menu-down.png`}
               alt='menu'
@@ -66,6 +66,14 @@ class Header extends React.Component {
                   style={{ textDecoration: 'none' }}
                 >
                   <span>Affiliate Dashboard</span>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to='/recommended-for-you'
+                  style={{ textDecoration: 'none' }}
+                >
+                  <span>Recommended for you</span>
                 </Link>
               </li>
               <li>
